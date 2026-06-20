@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parça Talep Formu</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; max-width: 500px; margin: auto; }
+        input, textarea, button { width: 100%; padding: 10px; margin: 10px 0; box-sizing: border-box; }
+        button { background-color: #28a745; color: white; border: none; cursor: pointer; font-size: 16px; }
+    </style>
+</head>
+<body>
+    <h2>Araç Bilgileri ve Parça Listesi</h2>
+    <form action="/kaydet" method="POST">
+        <label>Araç Plakası:</label>
+        <input type="text" name="plaka" placeholder="Örn: 07 ABC 123" required>
+        
+        <label>Araç Modeli:</label>
+        <input type="text" name="model" placeholder="Örn: Passat B8.5 veya Renault Symbol" required>
+        
+        <label>İstenen Parçalar (Liste halinde yazınız):</label>
+        <textarea name="parcalar" rows="6" placeholder="- Yağ filtresi&#10;- Triger kayışı&#10;- Fren balatası" required></textarea>
+        
+        <button type="submit">Listeyi Gönder</button>
+    </form>
+</body>
+</html>

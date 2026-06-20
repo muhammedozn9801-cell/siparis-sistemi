@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Sipariş Paneli</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h2>Gelen Parça Talepleri</h2>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Plaka</th>
+            <th>Model</th>
+            <th>İstenen Parçalar</th>
+        </tr>
+        {% for siparis in siparisler %}
+        <tr>
+            <td>{{ siparis[0] }}</td>
+            <td><strong>{{ siparis[1] }}</strong></td>
+            <td>{{ siparis[2] }}</td>
+            <td><pre style="margin:0; font-family:inherit;">{{ siparis[3] }}</pre></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
